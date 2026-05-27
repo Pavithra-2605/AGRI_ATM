@@ -1,0 +1,8 @@
+0 Bacterial Leaf Blight
+1 Brown Spot
+2 Healthy
+3 Leaf Blast
+4 Leaf Blight
+5 Leaf Scald
+6 Leaf smut
+7 Narrow Brown Spot
